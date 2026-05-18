@@ -47,11 +47,6 @@ class WordChainGame {
     String lastChar = lastWord[lastWord.length - 1];
     String firstChar = playerWord[0];
 
-    // 디버그: 각 글자의 코드 포인트 확인
-    print('[디버그] 마지막 글자: "$lastChar" (code: ${lastChar.codeUnitAt(0)})');
-    print('[디버그] 입력값: "$playerWord"');
-    print('[디버그] 첫 글자: "$firstChar" (code: ${firstChar.codeUnitAt(0)})');
-
     if (firstChar != lastChar) {
       print('❌ "$lastChar"로 시작하는 단어를 말씀해주세요!');
       return true;
