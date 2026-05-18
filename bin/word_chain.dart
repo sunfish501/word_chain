@@ -3,8 +3,6 @@ import 'dart:io';
 import 'package:word_chain/word_chain.dart';
 
 void main() {
-  stdin.encoding = utf8;
-
   final game = WordChainGame();
   game.start();
 
