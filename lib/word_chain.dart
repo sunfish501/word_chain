@@ -56,12 +56,6 @@ class WordChainGame {
       return true;
     }
 
-    // 유효한 단어 확인
-    if (!validWords.contains(playerWord)) {
-      print('❌ 유효하지 않은 단어입니다!');
-      return true;
-    }
-
     usedWords.add(playerWord);
     lastWord = playerWord;
     playerScore++;
