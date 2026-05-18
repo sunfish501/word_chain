@@ -9,9 +9,21 @@ void main() {
   // 게임 루프
   while (true) {
     stdout.write('당신의 단어: ');
-    String? input = stdin.readLineSync(encoding: utf8);
+    stdout.flush();
 
-    if (input == null || input == 'quit') {
+    String? input;
+    try {
+      input = stdin.readLineSync(encoding: utf8);
+    } catch (e) {
+      // stdin 에러 무시하고 계속
+      input = '';
+    }
+
+    if (input == null || input.trim().isEmpty) {
+      continue;
+    }
+
+    if (input.trim() == 'quit') {
       print('\n게임을 종료합니다.');
       break;
     }
