@@ -45,8 +45,10 @@ class WordChainGame {
 
     // 마지막 글자 확인
     String lastChar = lastWord[lastWord.length - 1];
-    if (playerWord[0] != lastChar) {
-      print('❌ "$lastChar"로 시작하는 단어를 말씀해주세요!');
+    String firstChar = playerWord[0];
+
+    if (firstChar != lastChar) {
+      print('❌ "$lastChar"로 시작하는 단어를 말씀해주세요! (입력: "$firstChar")');
       return true;
     }
 
